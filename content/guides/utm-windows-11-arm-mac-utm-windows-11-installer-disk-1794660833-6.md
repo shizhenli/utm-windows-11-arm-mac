@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 Installer Disk Boot Loop: Break the Restart Cycle"
 description: "Stuck in a Windows 11 installer boot loop on UTM? Learn how to diagnose the installer disk, verify boot order, and break the restart cycle safely."
-seo_title: "UTM Windows 11 Installer Disk Boot Loop: Fix the Restart Cycle"
+seo_title: "UTM Windows 11 Installer Disk Boot Loop: Break the Restart Cycle"
 seo_description: "Stuck in a Windows 11 installer boot loop on UTM? Learn how to diagnose the installer disk, verify boot order, and break the restart cycle safely."
 keywords:
   - "utm windows 11 installer disk"

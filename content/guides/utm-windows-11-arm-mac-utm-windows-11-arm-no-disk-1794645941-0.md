@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM No Disk: Diagnose the Missing Virtual Disk Before You Reinstall"
 description: "Windows 11 ARM setup can't see your UTM virtual disk? Follow these checks to diagnose the missing disk and get back to the installer's disk selection step."
-seo_title: "UTM Windows 11 ARM No Disk: Fix Installer Can't Find Virtual Disk"
+seo_title: "UTM Windows 11 ARM No Disk: Diagnose the Missing Virtual Disk Before You Reinstall"
 seo_description: "Windows 11 ARM setup can't see your UTM virtual disk? Follow these checks to diagnose the missing disk and get back to the installer's disk selection step."
 keywords:
   - "utm windows 11 arm no disk"

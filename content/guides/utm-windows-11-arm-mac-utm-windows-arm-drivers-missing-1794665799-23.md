@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Drivers Missing: Resolve the x86 App Compatibility Error Before You Reinstall"
 description: "Stuck at the arm app compatibility error when installing an x86 app or driver on Windows 11 ARM in UTM? Follow these checks to diagnose and restore compatibility."
-seo_title: "UTM Windows 11 ARM Drivers Missing: Fix x86 App Compatibility Error"
+seo_title: "UTM Windows 11 ARM Drivers Missing: Resolve the x86 App Compatibility Error Before You Reinstall"
 seo_description: "Stuck at the arm app compatibility error when installing an x86 app or driver on Windows 11 ARM in UTM? Follow these checks to diagnose and restore compatibility."
 keywords:
   - "utm windows arm drivers missing"

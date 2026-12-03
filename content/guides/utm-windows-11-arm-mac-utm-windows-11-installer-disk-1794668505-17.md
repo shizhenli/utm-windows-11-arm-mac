@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Installer Disk Boot Loop: Stop the Restart Cycle"
 description: "Stuck in a Windows 11 ARM installer boot loop on UTM? Learn how to check the installer disk, verify boot order, and break the restart cycle safely."
-seo_title: "Fix UTM Windows 11 Installer Disk Boot Loop on Apple Silicon"
+seo_title: "UTM Windows 11 ARM Installer Disk Boot Loop: Stop the Restart Cycle"
 seo_description: "Stuck in a Windows 11 ARM installer boot loop on UTM? Learn how to check the installer disk, verify boot order, and break the restart cycle safely."
 keywords:
   - "utm windows 11 installer disk"

@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Drivers Missing: Fix the x86 App Compatibility Error"
 description: "Troubleshoot the arm app compatibility error in a Windows 11 ARM VM on UTM when an x86 app or driver refuses to install. Step-by-step checks and a verification test."
-seo_title: "UTM Windows 11 ARM Drivers Missing: Fix x86 App Compatibility Error"
+seo_title: "UTM Windows 11 ARM Drivers Missing: Fix the x86 App Compatibility Error"
 seo_description: "Troubleshoot the arm app compatibility error in a Windows 11 ARM VM on UTM when an x86 app or driver refuses to install. Step-by-step checks and a verification test."
 keywords:
   - "utm windows arm drivers missing"

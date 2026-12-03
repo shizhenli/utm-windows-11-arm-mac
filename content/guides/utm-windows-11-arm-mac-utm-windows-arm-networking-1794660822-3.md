@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Networking: Diagnose and Fix the Missing Adapter"
 description: "Step-by-step diagnosis for UTM Windows 11 ARM networking when the VM has no network adapter or cannot reach the host. Check shared network, adapter presence, and IP configuration."
-seo_title: "UTM Windows 11 ARM Networking: Fix No Network Adapter"
+seo_title: "UTM Windows 11 ARM Networking: Diagnose and Fix the Missing Adapter"
 seo_description: "Step-by-step diagnosis for UTM Windows 11 ARM networking when the VM has no network adapter or cannot reach the host. Check shared network, adapter presence, and IP configuration."
 keywords:
   - "utm windows arm networking"

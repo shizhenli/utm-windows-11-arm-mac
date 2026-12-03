@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Install Loop: Break the Restart Cycle Before Setup Completes"
 description: "Stuck in a UTM Windows 11 ARM install loop? Learn how to diagnose the restart cycle, verify the fix, and recover your VM without reinstalling from scratch."
-seo_title: "UTM Windows 11 Install Loop: Fix the Restart Cycle"
+seo_title: "UTM Windows 11 ARM Install Loop: Break the Restart Cycle Before Setup Completes"
 seo_description: "Stuck in a UTM Windows 11 ARM install loop? Learn how to diagnose the restart cycle, verify the fix, and recover your VM without reinstalling from scratch."
 keywords:
   - "utm windows 11 install loop"

@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 Install Loop: Break the Restart Cycle"
 description: "Stuck in a UTM Windows 11 install loop? Learn how to diagnose and break the restart cycle so Windows Setup continues normally."
-seo_title: "Fix UTM Windows 11 Install Loop: Stop the Restart Cycle"
+seo_title: "UTM Windows 11 Install Loop: Break the Restart Cycle"
 seo_description: "Stuck in a UTM Windows 11 install loop? Learn how to diagnose and break the restart cycle so Windows Setup continues normally."
 keywords:
   - "utm windows 11 install loop"

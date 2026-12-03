@@ -1,7 +1,7 @@
 ---
 title: "UTM Share Configured but No Drive Appears in Windows 11 ARM: Diagnose the Missing Network Path"
 description: "Troubleshoot a UTM shared folder that is configured but not visible in Windows 11 ARM. Check the share protocol, verify the network path, and restore access."
-seo_title: "UTM Shared Folder Not Working: Fix Missing Drive in Windows 11 ARM"
+seo_title: "UTM Share Configured but No Drive Appears in Windows 11 ARM: Diagnose the Missing Network Path"
 seo_description: "Troubleshoot a UTM shared folder that is configured but not visible in Windows 11 ARM. Check the share protocol, verify the network path, and restore access."
 keywords:
   - "utm shared folder not working"

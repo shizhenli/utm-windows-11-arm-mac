@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 Installer Disk Boot Loop: Diagnose the Restart Cycle"
 description: "Stop the Windows 11 ARM installer from restarting at the same screen in UTM. Check the installer disk, boot order, and virtual disk settings to complete setup."
-seo_title: "UTM Windows 11 Installer Disk Boot Loop: Fix the Restart Cycle"
+seo_title: "UTM Windows 11 Installer Disk Boot Loop: Diagnose the Restart Cycle"
 seo_description: "Stop the Windows 11 ARM installer from restarting at the same screen in UTM. Check the installer disk, boot order, and virtual disk settings to complete setup."
 keywords:
   - "utm windows 11 installer disk"

@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 Install Loop: Stop the Setup Restart Cycle Before Diagnosis"
 description: "Stuck in a UTM Windows 11 install loop? Learn how to break the setup restart cycle with targeted checks, a verification test, and a safe rollback."
-seo_title: "UTM Windows 11 Install Loop: Fix the Restart Cycle"
+seo_title: "UTM Windows 11 Install Loop: Stop the Setup Restart Cycle Before Diagnosis"
 seo_description: "Stuck in a UTM Windows 11 install loop? Learn how to break the setup restart cycle with targeted checks, a verification test, and a safe rollback."
 keywords:
   - "utm windows 11 install loop"

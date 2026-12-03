@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows ARM App Compatibility: Resolve the x86 Install Refusal Before Diagnosis"
 description: "Troubleshoot x86 app or driver install refusal on Windows 11 ARM in UTM. Follow checks, interpret results, and verify with a test before rolling back."
-seo_title: "UTM Windows ARM App Compatibility: Fix x86 Install Refusal"
+seo_title: "UTM Windows ARM App Compatibility: Resolve the x86 Install Refusal Before Diagnosis"
 seo_description: "Troubleshoot x86 app or driver install refusal on Windows 11 ARM in UTM. Follow checks, interpret results, and verify with a test before rolling back."
 keywords:
   - "utm windows arm app compatibility"

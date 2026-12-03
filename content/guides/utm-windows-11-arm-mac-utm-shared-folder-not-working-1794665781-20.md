@@ -1,7 +1,7 @@
 ---
 title: "UTM Shared Folder Not Working: Why Windows 11 ARM Shows No Drive and How to Diagnose It"
 description: "UTM shared folder configured but no drive appears in Windows 11 ARM? Follow these checks to diagnose the missing share before reinstalling anything."
-seo_title: "UTM Shared Folder Not Working: Fix Missing Drive in Windows 11 ARM"
+seo_title: "UTM Shared Folder Not Working: Why Windows 11 ARM Shows No Drive and How to Diagnose It"
 seo_description: "UTM shared folder configured but no drive appears in Windows 11 ARM? Follow these checks to diagnose the missing share before reinstalling anything."
 keywords:
   - "utm shared folder not working"

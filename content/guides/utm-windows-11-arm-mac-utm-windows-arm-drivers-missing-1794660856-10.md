@@ -1,7 +1,7 @@
 ---
 title: "UTM Windows 11 ARM Drivers Missing: Resolve the x86 App Compatibility Error"
 description: "Fix the x86 app compatibility error in Windows 11 ARM on UTM when drivers appear missing. Step-by-step checks, verification, and rollback for Apple Silicon Macs."
-seo_title: "UTM Windows 11 ARM Drivers Missing: Fix x86 App Compatibility Error"
+seo_title: "UTM Windows 11 ARM Drivers Missing: Resolve the x86 App Compatibility Error"
 seo_description: "Fix the x86 app compatibility error in Windows 11 ARM on UTM when drivers appear missing. Step-by-step checks, verification, and rollback for Apple Silicon Macs."
 keywords:
   - "utm windows arm drivers missing"
