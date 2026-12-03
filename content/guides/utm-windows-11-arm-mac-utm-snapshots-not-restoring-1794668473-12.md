@@ -31,8 +31,6 @@ From UTM's menu, choose Send Shutdown Signal rather than Force Stop. Wait up to 
 
 ## Rollback and recovery
 
-If the VM remains unbootable, delete the failed snapshot and restore the previous one. Keep a copy of the VM bundle before any further restore. For persistent cases where **utm snapshots not restoring** blocks your work,
+If the VM remains unbootable, delete the failed snapshot and restore the previous one. Keep a copy of the VM bundle before any further restore. For persistent cases where **utm snapshots not restoring** blocks your work, [ask for help](/#consult) before reinstalling Windows, since the virtual disk may still be recoverable.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before reinstalling Windows, since the virtual disk may still be recoverable.

@@ -31,8 +31,6 @@ Create a new temporary VM with a 64 GB NVMe drive and attach the same Windows 11
 
 Before changing interfaces, duplicate the VM or snapshot it. If switching to NVMe causes boot issues later, revert to the snapshot and try loading VirtIO drivers instead.
 
-If these steps don't restore detection,
+If these steps don't restore detection, [ask for help](/#consult) with your UTM version and drive settings.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and drive settings.

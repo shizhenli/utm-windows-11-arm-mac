@@ -27,8 +27,6 @@ In the same Drives panel, ensure the virtual disk is not set to Removable and th
 
 Start the VM and proceed to the disk selection screen. If the virtual disk now appears, select it and continue. If it still doesn't, shut down the VM, create a fresh disk image in UTM, and repeat the steps. Keep a backup of your VM bundle before making changes so you can roll back if needed.
 
-If the disk remains invisible after these checks,
+If the disk remains invisible after these checks, [ask for help](/#consult) with your UTM version and VM settings.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and VM settings.

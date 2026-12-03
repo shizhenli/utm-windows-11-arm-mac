@@ -29,10 +29,8 @@ After adjusting the drive, restart the VM and reach the disk screen again. A hea
 
 ## Rollback and recovery
 
-Before changing anything, duplicate the VM in UTM so you can revert. If a new drive configuration makes things worse, delete the added drive and restore the duplicate. For guided diagnosis,
+Before changing anything, duplicate the VM in UTM so you can revert. If a new drive configuration makes things worse, delete the added drive and restore the duplicate. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).
 
 One common cause is a mismatched **utm windows 11 installer disk** configuration, so verify the drive is attached and sized correctly before reinstalling Windows.

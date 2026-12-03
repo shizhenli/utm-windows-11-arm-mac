@@ -31,8 +31,6 @@ Start the VM and watch the first setup screen. Press a key when prompted to boot
 
 If the loop persists, shut down the VM, remove the installer ISO, and re-add it from a freshly downloaded Windows 11 ARM image. Keep a backup of the VM bundle before further changes so you can restore the previous state.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with the exact screen where setup restarts.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with the exact screen where setup restarts.

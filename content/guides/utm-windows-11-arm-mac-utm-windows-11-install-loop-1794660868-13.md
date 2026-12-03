@@ -29,8 +29,6 @@ After making either change, start the VM and watch the first restart. The expect
 
 ## Rollback and Recovery
 
-If the VM becomes unbootable after these changes, reattach the ISO and boot from it to run startup repair. Keep a snapshot before editing drive settings so you can revert quickly. For a guided diagnosis of your **utm windows 11 install loop**,
+If the VM becomes unbootable after these changes, reattach the ISO and boot from it to run startup repair. Keep a snapshot before editing drive settings so you can revert quickly. For a guided diagnosis of your **utm windows 11 install loop**, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

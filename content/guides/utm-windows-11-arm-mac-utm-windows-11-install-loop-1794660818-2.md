@@ -29,8 +29,6 @@ Start the VM and watch the first reboot. If it proceeds to the regional settings
 
 ## Rollback and recovery
 
-If the loop persists, delete the failed virtual disk and create a new one, then reinstall. Keep the old disk image until the new install succeeds so you can recover any data. For guided diagnosis,
+If the loop persists, delete the failed virtual disk and create a new one, then reinstall. Keep the old disk image until the new install succeeds so you can recover any data. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

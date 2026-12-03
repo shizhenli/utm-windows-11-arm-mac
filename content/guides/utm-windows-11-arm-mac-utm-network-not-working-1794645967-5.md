@@ -31,8 +31,6 @@ In Windows, open Command Prompt and run ipconfig. You should see an IPv4 address
 
 If the new settings make things worse, shut down the VM, return to Edit, and restore the previous network mode and adapter. Keep a note of the original values before changing them.
 
-If these steps do not restore connectivity,
+If these steps do not restore connectivity, [ask for help](/#consult) with your UTM version and the ipconfig output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and the ipconfig output.

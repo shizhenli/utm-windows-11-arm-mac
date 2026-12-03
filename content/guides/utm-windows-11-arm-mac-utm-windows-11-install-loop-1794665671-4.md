@@ -29,8 +29,6 @@ After adjusting the boot order, restart the VM. Setup should now load from the v
 
 ## Rollback and Recovery
 
-If the loop continues, revert to a snapshot taken before the install, or detach the ISO and boot from the virtual disk alone. For persistent issues,
+If the loop continues, revert to a snapshot taken before the install, or detach the ISO and boot from the virtual disk alone. For persistent issues, [ask for help](/#consult) with your UTM configuration details.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM configuration details.

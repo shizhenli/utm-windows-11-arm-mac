@@ -33,8 +33,6 @@ Start the VM in safe mode by holding Shift during boot. If Windows reaches the r
 
 Before retrying, duplicate the VM bundle in Finder as a backup. Then restore the oldest known-good snapshot. If the VM remains slow, create a new VM and attach the existing disk image to preserve your data.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with your UTM version and snapshot details.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and snapshot details.

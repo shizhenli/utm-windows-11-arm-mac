@@ -29,8 +29,6 @@ After a successful restore, start the VM and wait for the Windows desktop. Open 
 
 ## Rollback and recovery
 
-If the VM remains unbootable, do not delete the disk. Duplicate the VM bundle first, then restore the most recent snapshot that booted. If none work,
+If the VM remains unbootable, do not delete the disk. Duplicate the VM bundle first, then restore the most recent snapshot that booted. If none work, [ask for help](/#consult) before reinstalling Windows.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before reinstalling Windows.

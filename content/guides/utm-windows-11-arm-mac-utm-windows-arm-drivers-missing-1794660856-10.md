@@ -29,8 +29,6 @@ Install a known ARM64 app from the Microsoft Store, such as the ARM64 version of
 
 ## Rollback and recovery
 
-If you changed driver settings or installed a workaround, use System Restore to return to a previous point. Uninstall the failed app completely before retrying. For apps with no ARM64 driver, use a remote desktop or a cloud PC instead. If you need a guided diagnosis,
+If you changed driver settings or installed a workaround, use System Restore to return to a previous point. Uninstall the failed app completely before retrying. For apps with no ARM64 driver, use a remote desktop or a cloud PC instead. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

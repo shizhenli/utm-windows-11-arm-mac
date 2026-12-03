@@ -31,8 +31,6 @@ Create a restore point, then install a known 64-bit x86 app such as 7-Zip. If it
 
 If changes worsen behavior, use System Restore to return to the restore point, or revert the UTM VM snapshot taken before testing. Remove any compatibility flags you added.
 
-If the refusal persists after these checks,
+If the refusal persists after these checks, [ask for help](/#consult) with the exact installer name and error text.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with the exact installer name and error text.

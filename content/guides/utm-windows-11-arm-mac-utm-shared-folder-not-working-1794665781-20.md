@@ -31,8 +31,6 @@ In PowerShell, run `net view \\utm` and note the result. If it returns the share
 
 If a recent UTM update or share edit caused the problem, revert to your last VM snapshot or remove and re-add the share with the same path. Keep a snapshot before further changes so you can recover quickly.
 
-If these checks do not restore the share,
+If these checks do not restore the share, [ask for help](/#consult) with your UTM version and the PowerShell output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and the PowerShell output.

@@ -35,8 +35,6 @@ Create a test file on your Mac inside the shared folder. Then in Windows, open t
 
 If mapping fails or causes errors, disconnect the mapped drive in File Explorer and revert the SPICE WebDAV service to its previous startup setting. Then re-check the UTM sharing settings before trying again.
 
-If these steps don't restore the share,
+If these steps don't restore the share, [ask for help](/#consult) with your UTM version and Windows build.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and Windows build.

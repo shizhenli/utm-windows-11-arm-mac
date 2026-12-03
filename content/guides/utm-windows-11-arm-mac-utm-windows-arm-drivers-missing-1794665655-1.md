@@ -29,8 +29,6 @@ Install a known ARM64-compatible app from the Microsoft Store, such as a simple 
 
 ## Rollback and recovery
 
-If you changed driver settings or attempted manual driver installation, use System Restore to return to a previous restore point. Avoid forcing x86 drivers, as this can destabilize the VM. For persistent compatibility questions,
+If you changed driver settings or attempted manual driver installation, use System Restore to return to a previous restore point. Avoid forcing x86 drivers, as this can destabilize the VM. For persistent compatibility questions, [ask for help](/#consult) before making further changes.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before making further changes.

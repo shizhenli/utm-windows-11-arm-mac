@@ -29,8 +29,6 @@ Install a known ARM64 app from the Microsoft Store, such as an ARM-native utilit
 
 ## Rollback and Recovery
 
-Before changing anything, create a UTM snapshot. If a driver installation leaves the VM unstable, restore that snapshot. Do not force-install an x86 driver; it can break boot. If the ARM64 driver package is genuinely absent, you may need to rebuild the VM from a fresh Windows 11 ARM ISO. For guided diagnosis,
+Before changing anything, create a UTM snapshot. If a driver installation leaves the VM unstable, restore that snapshot. Do not force-install an x86 driver; it can break boot. If the ARM64 driver package is genuinely absent, you may need to rebuild the VM from a fresh Windows 11 ARM ISO. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

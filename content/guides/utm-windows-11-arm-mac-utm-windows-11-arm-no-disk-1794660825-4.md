@@ -29,8 +29,6 @@ Return to the disk selection screen. If the virtual disk now appears, select it 
 
 ## Rollback and recovery
 
-If changes make the VM unbootable, revert to your last UTM snapshot or restore the previous drive settings. Do not delete the VM bundle until you have copied any existing data. For guided diagnosis,
+If changes make the VM unbootable, revert to your last UTM snapshot or restore the previous drive settings. Do not delete the VM bundle until you have copied any existing data. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

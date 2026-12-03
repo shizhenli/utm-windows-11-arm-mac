@@ -31,8 +31,6 @@ Detach the ISO, save, and start the VM. If Windows Setup no longer appears and t
 
 If detaching the ISO leaves you with no bootable system, reattach it, boot to setup, and use Repair your computer to run startup repair. Keep a snapshot before changes so you can revert.
 
-If the cycle persists after these checks,
+If the cycle persists after these checks, [ask for help](/#consult) with your VM settings and the exact screen sequence.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your VM settings and the exact screen sequence.

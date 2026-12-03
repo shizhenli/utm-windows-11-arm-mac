@@ -27,8 +27,6 @@ In Windows, open Command Prompt and run ipconfig. Note the IPv4 address and defa
 ## Rollback and recovery
 Before changing more settings, take a UTM snapshot. If a network change makes things worse, revert to the snapshot and reapply one change at a time. Keep a note of the original Network mode so you can restore it.
 
-If these checks don't restore the expected outcome,
+If these checks don't restore the expected outcome, [ask for help](/#consult) with your UTM network mode and ipconfig output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM network mode and ipconfig output.

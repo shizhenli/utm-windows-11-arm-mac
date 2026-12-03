@@ -29,8 +29,6 @@ After adjusting the drive type or loading the driver, return to the disk selecti
 
 ## Rollback and recovery
 
-Before changing anything, duplicate your VM in UTM so you can revert. If the new disk still isn't detected, delete the added disk, restore your backup, and recreate the VM with an NVMe drive from the start. For hands-on help,
+Before changing anything, duplicate your VM in UTM so you can revert. If the new disk still isn't detected, delete the added disk, restore your backup, and recreate the VM with an NVMe drive from the start. For hands-on help, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

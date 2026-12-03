@@ -29,10 +29,8 @@ Start the VM and watch the first setup screen. Press a key when prompted to boot
 
 ## Rollback and recovery
 
-If changes make things worse, revert the VM to a snapshot taken before editing drives. If no snapshot exists, detach all drives, reattach the ISO as a DVD, and set boot order again. For persistent loops,
+If changes make things worse, revert the VM to a snapshot taken before editing drives. If no snapshot exists, detach all drives, reattach the ISO as a DVD, and set boot order again. For persistent loops, [ask for help](/#consult) with your VM configuration details.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your VM configuration details.
 
 A correctly attached **utm windows 11 installer disk** and the right boot order should stop the restart cycle and let setup finish.

@@ -29,8 +29,6 @@ Once you have switched to SMB and confirmed network connectivity, open File Expl
 
 ## Rollback and recovery
 
-If changes make things worse, revert the shared folder protocol to its previous setting and restart the VM. You can also remove and re-add the share in UTM settings. For persistent problems,
+If changes make things worse, revert the shared folder protocol to its previous setting and restart the VM. You can also remove and re-add the share in UTM settings. For persistent problems, [ask for help](/#consult) before making further changes.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before making further changes.

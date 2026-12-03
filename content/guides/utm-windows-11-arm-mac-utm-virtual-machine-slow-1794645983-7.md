@@ -29,8 +29,6 @@ Start the VM. Open Task Manager in Windows and watch CPU and disk usage for two 
 
 ## Rollback and Recovery
 
-If the VM remains unbootable, restore from a known-good snapshot or reinstall Windows 11 ARM using a fresh UTM VM. Before deleting anything, export your data via shared folders. For persistent **utm virtual machine slow** behavior, consider reinstalling UTM and recreating the VM with default settings. If you need guided assistance,
+If the VM remains unbootable, restore from a known-good snapshot or reinstall Windows 11 ARM using a fresh UTM VM. Before deleting anything, export your data via shared folders. For persistent **utm virtual machine slow** behavior, consider reinstalling UTM and recreating the VM with default settings. If you need guided assistance, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

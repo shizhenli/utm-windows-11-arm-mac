@@ -33,8 +33,6 @@ Start the VM and press a key when prompted to boot from the installer. If setup 
 
 ## Rollback note
 
-Before changing attachments, duplicate the VM in UTM so you can restore the previous configuration. If the loop persists,
+Before changing attachments, duplicate the VM in UTM so you can restore the previous configuration. If the loop persists, [ask for help](/#consult) with the exact screen title and your drive list.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with the exact screen title and your drive list.

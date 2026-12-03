@@ -29,8 +29,6 @@ Create a small text file on the Mac inside the shared folder. In Windows, open t
 
 ## Rollback note
 
-If manual mounting fails repeatedly, remove the shared folder entry in UTM, save, and add it again with a simple path and name. This resets the configuration without touching the VM disk. If the share still does not appear,
+If manual mounting fails repeatedly, remove the shared folder entry in UTM, save, and add it again with a simple path and name. This resets the configuration without touching the VM disk. If the share still does not appear, [ask for help](/#consult) with the exact error text. For any **utm shared folder not working** case, record the error code before changing settings again.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with the exact error text. For any **utm shared folder not working** case, record the error code before changing settings again.

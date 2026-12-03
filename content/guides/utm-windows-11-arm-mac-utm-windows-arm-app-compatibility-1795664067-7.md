@@ -29,8 +29,6 @@ Install a known ARM64-native app from the Microsoft Store and launch it. If it o
 
 ## Rollback and recovery
 
-Before changing VM settings, shut down Windows and take a UTM snapshot. If a compatibility change makes the VM unstable, restore that snapshot. If the diagnosis remains unclear,
+Before changing VM settings, shut down Windows and take a UTM snapshot. If a compatibility change makes the VM unstable, restore that snapshot. If the diagnosis remains unclear, [ask for help](/#consult) with the exact error text and the systeminfo output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with the exact error text and the systeminfo output.

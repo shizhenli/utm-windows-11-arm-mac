@@ -31,8 +31,6 @@ After obtaining an ARM64 driver, disable driver signature enforcement temporaril
 
 If the new driver causes instability, boot into Safe Mode (same Startup Settings, press 4) and use Device Manager to roll back the driver or uninstall it. System Restore can also revert changes. Always create a restore point before installing unsigned drivers.
 
-If you need personalized guidance,
+If you need personalized guidance, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

@@ -27,8 +27,6 @@ After making changes, boot the installer again and reach the disk selection step
 
 If you changed the drive type and the installer now fails elsewhere, revert to the previous drive setting in UTM and reattach the original ISO. Your existing virtual disk file remains intact unless you manually deleted it; do not format or recreate it until you've confirmed the correct driver or interface.
 
-This **utm windows 11 arm no disk** issue is usually resolved by loading the VirtIO driver or switching the disk interface. If the disk still won't appear,
+This **utm windows 11 arm no disk** issue is usually resolved by loading the VirtIO driver or switching the disk interface. If the disk still won't appear, [ask for help](/#consult) with your VM settings and diskpart output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your VM settings and diskpart output.

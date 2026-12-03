@@ -31,10 +31,8 @@ After adjusting the boot order and confirming the disk, start the VM. The instal
 
 ## Rollback and recovery
 
-If changes worsen the issue, revert to a previous VM snapshot or delete the VM and start fresh. Keep your ISO and any data backed up. For personalized diagnostics,
+If changes worsen the issue, revert to a previous VM snapshot or delete the VM and start fresh. Keep your ISO and any data backed up. For personalized diagnostics, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).
 
 A persistent **utm windows 11 install loop** often points to boot order or media issues, so address those first.

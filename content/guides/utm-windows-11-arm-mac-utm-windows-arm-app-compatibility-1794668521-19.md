@@ -31,8 +31,6 @@ Download a known x86 app that does not require drivers, such as 7-Zip (x86 versi
 
 If the failed install left partial files, use Settings > Apps > Installed apps to remove any entry, then run Disk Cleanup. If the VM becomes unstable, restore a UTM snapshot taken before the attempt. For persistent driver-related failures, consider whether an ARM64 alternative exists.
 
-If these steps do not resolve the refusal,
+If these steps do not resolve the refusal, [ask for help](/#consult) for a targeted diagnosis.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) for a targeted diagnosis.

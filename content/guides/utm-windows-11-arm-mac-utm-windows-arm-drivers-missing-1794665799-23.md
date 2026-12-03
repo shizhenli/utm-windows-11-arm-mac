@@ -30,8 +30,6 @@ Re-run the installer. If it completes without the compatibility error, open the 
 ## Rollback note
 If changes worsen the issue, use System Restore to revert to a point before your modifications. Create a snapshot in UTM before retrying.
 
-If the error remains after these steps,
+If the error remains after these steps, [ask for help](/#consult) for a targeted review.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) for a targeted review.

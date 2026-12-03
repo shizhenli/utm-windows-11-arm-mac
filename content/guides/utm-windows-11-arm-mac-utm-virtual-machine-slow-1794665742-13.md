@@ -29,8 +29,6 @@ Start the VM and open Task Manager in Windows. Watch CPU and disk usage for one 
 
 ## Recovery if the VM is unbootable
 
-If a snapshot restore left the VM unbootable, revert to the previous snapshot in UTM's snapshot manager. If none exist, create a new VM and attach the existing disk image as a second drive to recover files. For persistent **utm virtual machine slow** behavior after these checks,
+If a snapshot restore left the VM unbootable, revert to the previous snapshot in UTM's snapshot manager. If none exist, create a new VM and attach the existing disk image as a second drive to recover files. For persistent **utm virtual machine slow** behavior after these checks, [ask for help](/#consult) before reinstalling Windows.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before reinstalling Windows.

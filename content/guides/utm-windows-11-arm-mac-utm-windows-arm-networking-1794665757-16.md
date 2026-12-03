@@ -33,8 +33,6 @@ Open a browser in the VM and load a simple site, or run ping 1.1.1.1. Success me
 
 ## Rollback and recovery
 
-If changes make things worse, revert the UTM network setting to its previous mode and restart the VM. If the adapter disappears after a Windows update, use Device Manager to scan for hardware changes. For guided diagnosis,
+If changes make things worse, revert the UTM network setting to its previous mode and restart the VM. If the adapter disappears after a Windows update, use Device Manager to scan for hardware changes. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

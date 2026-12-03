@@ -31,8 +31,6 @@ With the VM running, open Command Prompt and run `ping 8.8.8.8`, then `ping <hos
 
 Before changing modes, note the original setting. If a new mode breaks connectivity, revert to the previous mode and reboot the VM. If the adapter vanishes entirely, remove and re-add the network device in UTM settings, then reinstall the virtio network driver inside Windows.
 
-If these steps do not restore the expected result,
+If these steps do not restore the expected result, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

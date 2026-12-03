@@ -33,8 +33,6 @@ After installing an ARM64 driver, return to Device Manager, right-click the devi
 
 ## Rollback and recovery
 
-If the new driver causes instability, open Device Manager, right-click the device, choose Properties > Driver > Roll Back Driver. If that is unavailable, use System Restore to return to a prior point. Keep a snapshot of your UTM VM before major driver changes so you can revert quickly. For further diagnosis,
+If the new driver causes instability, open Device Manager, right-click the device, choose Properties > Driver > Roll Back Driver. If that is unavailable, use System Restore to return to a prior point. Keep a snapshot of your UTM VM before major driver changes so you can revert quickly. For further diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

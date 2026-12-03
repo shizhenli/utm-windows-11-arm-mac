@@ -29,8 +29,6 @@ Create a new Windows 11 ARM VM in UTM with a fresh installation. Attempt to inst
 
 ## Rollback and Recovery
 
-Before making changes, snapshot your VM in UTM. If a workaround like enabling the x86 emulation layer via Windows Features causes instability, revert to the snapshot. For persistent issues, consider using a remote desktop to a physical x86 PC as a temporary workaround. If you need personalized guidance,
+Before making changes, snapshot your VM in UTM. If a workaround like enabling the x86 emulation layer via Windows Features causes instability, revert to the snapshot. For persistent issues, consider using a remote desktop to a physical x86 PC as a temporary workaround. If you need personalized guidance, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

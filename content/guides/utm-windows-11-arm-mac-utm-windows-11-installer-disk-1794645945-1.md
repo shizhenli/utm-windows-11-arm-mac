@@ -29,8 +29,6 @@ After loading the driver or switching to NVMe, refresh the disk list. A correctl
 
 ## Rollback note
 
-If switching interfaces or adding drivers makes things worse, revert to your previous UTM settings snapshot before changing anything else. For hands-on help with your **utm windows 11 installer disk** configuration,
+If switching interfaces or adding drivers makes things worse, revert to your previous UTM settings snapshot before changing anything else. For hands-on help with your **utm windows 11 installer disk** configuration, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

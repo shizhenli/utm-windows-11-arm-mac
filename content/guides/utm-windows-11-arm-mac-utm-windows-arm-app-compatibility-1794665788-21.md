@@ -29,8 +29,6 @@ After adjusting settings, rerun the installer. A successful start shows a UAC pr
 
 ## Rollback Note
 
-If you changed `hypervisorlaunchtype`, revert with `bcdedit /set hypervisorlaunchtype off` and reboot to restore the previous state. For persistent **utm windows arm app compatibility** errors,
+If you changed `hypervisorlaunchtype`, revert with `bcdedit /set hypervisorlaunchtype off` and reboot to restore the previous state. For persistent **utm windows arm app compatibility** errors, [ask for help](/#consult) with your Event Viewer logs.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your Event Viewer logs.

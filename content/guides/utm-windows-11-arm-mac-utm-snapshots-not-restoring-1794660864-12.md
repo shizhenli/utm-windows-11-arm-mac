@@ -31,8 +31,6 @@ Start the VM and wait for Windows to reach the desktop. Open Task Manager and wa
 
 If the VM still will not shut down or remains slow, revert to the snapshot you took before the problematic restore. Keep that known-good snapshot untouched. If no good snapshot exists, create a new VM with the same Windows 11 ARM installer and attach your existing disk image to recover files.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with your UTM version and snapshot details.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and snapshot details.

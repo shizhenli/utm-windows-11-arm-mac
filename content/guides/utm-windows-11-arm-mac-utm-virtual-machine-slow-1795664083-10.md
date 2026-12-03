@@ -29,8 +29,6 @@ Shut down Windows normally from the Start menu. If it hangs, wait two minutes, t
 
 ## Rollback and Recovery
 
-Revert to the last known-good snapshot before the slowdown. If no snapshot exists, create a new VM and attach the existing disk image to preserve data. For persistent shutdown failures, boot Windows into Safe Mode via UTM's boot menu and run a disk check. If these steps don't resolve it,
+Revert to the last known-good snapshot before the slowdown. If no snapshot exists, create a new VM and attach the existing disk image to preserve data. For persistent shutdown failures, boot Windows into Safe Mode via UTM's boot menu and run a disk check. If these steps don't resolve it, [ask for help](/#consult) with your UTM logs.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM logs.

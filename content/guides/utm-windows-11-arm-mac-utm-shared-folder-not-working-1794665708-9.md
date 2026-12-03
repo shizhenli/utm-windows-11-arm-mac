@@ -29,8 +29,6 @@ In UTM, enable the share again and set it to mount at boot. Restart Windows. Ope
 
 ## Rollback and recovery
 
-If the share still does not appear, remove it in UTM settings, restart the VM, and add it back with a single simple folder such as your Downloads directory. If Windows stops booting after a share change, boot into safe mode and remove any mapped drive entries with `net use /delete`. For a guided review of your VM configuration,
+If the share still does not appear, remove it in UTM settings, restart the VM, and add it back with a single simple folder such as your Downloads directory. If Windows stops booting after a share change, boot into safe mode and remove any mapped drive entries with `net use /delete`. For a guided review of your VM configuration, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

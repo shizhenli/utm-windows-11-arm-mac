@@ -33,8 +33,6 @@ Boot the VM and let it reach the desktop. Open Task Manager and watch CPU usage 
 
 If the VM remains unbootable, do not overwrite the bundle. Duplicate it first, then restore the previous snapshot in the copy. Keep the original for recovery.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

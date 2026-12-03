@@ -29,8 +29,6 @@ After addressing the driver, rerun the installer. If it completes, open the app 
 
 ## Rollback and Recovery
 
-If changes cause instability, use System Restore to revert to a point before your driver attempts. In UTM, you can also revert to a VM snapshot taken before the installation. For personalized diagnosis,
+If changes cause instability, use System Restore to revert to a point before your driver attempts. In UTM, you can also revert to a VM snapshot taken before the installation. For personalized diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

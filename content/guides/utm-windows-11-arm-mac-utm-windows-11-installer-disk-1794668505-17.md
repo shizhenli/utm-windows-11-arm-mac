@@ -29,8 +29,6 @@ Start the VM and watch the first reboot. When the screen flashes, confirm the VM
 
 ## Rollback and recovery
 
-If the VM becomes unbootable, shut it down, reattach the **utm windows 11 installer disk**, and boot from it to run Startup Repair. Keep a snapshot before changes so you can revert. For guided diagnostics,
+If the VM becomes unbootable, shut it down, reattach the **utm windows 11 installer disk**, and boot from it to run Startup Repair. Keep a snapshot before changes so you can revert. For guided diagnostics, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

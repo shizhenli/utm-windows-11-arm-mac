@@ -29,10 +29,8 @@ Boot the installer and reach the disk selection step. A working configuration li
 
 ## Rollback note
 
-If changing the interface does not help, revert the drive settings to their previous values before making further changes, so you can isolate which adjustment mattered. For a guided diagnosis of your **utm windows 11 installer disk** configuration,
+If changing the interface does not help, revert the drive settings to their previous values before making further changes, so you can isolate which adjustment mattered. For a guided diagnosis of your **utm windows 11 installer disk** configuration, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).
 
 Repeat the same check after a restart and confirm the result twice.

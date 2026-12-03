@@ -33,8 +33,6 @@ From Windows, run `ping 8.8.8.8`. Replies confirm outbound networking. Then run 
 
 ## Rollback note
 
-If changes make things worse, return Network mode to Shared Network and restart the VM. That restores the default state without reinstalling Windows. For deeper diagnosis,
+If changes make things worse, return Network mode to Shared Network and restart the VM. That restores the default state without reinstalling Windows. For deeper diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

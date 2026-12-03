@@ -29,8 +29,6 @@ After restoring a valid snapshot, start the VM and watch the boot process. If Wi
 
 If the VM remains slow or unbootable, shut it down forcefully in UTM (stop button), then restore the previous snapshot. If none work, create a new VM and attach your existing virtual disk as a second drive to recover files. Keep a known-good snapshot before major changes.
 
-If **utm snapshots not restoring** keeps happening,
+If **utm snapshots not restoring** keeps happening, [ask for help](/#consult) with your UTM version and snapshot list.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and snapshot list.

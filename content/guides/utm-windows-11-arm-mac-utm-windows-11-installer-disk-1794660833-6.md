@@ -33,8 +33,6 @@ Restart the VM and observe the boot sequence. If Windows setup proceeds past the
 
 ## Rollback Note
 
-If the loop persists, revert the boot order to its original state and reattach the installer disk. If you're still stuck,
+If the loop persists, revert the boot order to its original state and reattach the installer disk. If you're still stuck, [ask for help](/#consult) for a guided diagnosis.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) for a guided diagnosis.

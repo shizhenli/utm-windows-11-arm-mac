@@ -29,8 +29,6 @@ Shut down Windows normally from the Start menu. If it hangs, wait two minutes, t
 
 ## Rollback and recovery
 
-If the VM remains unbootable, delete the failed snapshot and restore the previous one. Keep a copy of the VM bundle before further changes. For a persistent **utm virtual machine slow** state that survives a clean snapshot boot,
+If the VM remains unbootable, delete the failed snapshot and restore the previous one. Keep a copy of the VM bundle before further changes. For a persistent **utm virtual machine slow** state that survives a clean snapshot boot, [ask for help](/#consult) before reinstalling Windows.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) before reinstalling Windows.

@@ -27,8 +27,6 @@ Start the VM and watch the first restart. If setup continues to the region and a
 
 ## Rollback and Recovery
 
-If the loop persists, revert to a snapshot taken before the install, or create a new VM and attach the verified ARM64 ISO. Do not delete the existing virtual disk until you confirm the new VM boots. For hands-on help,
+If the loop persists, revert to a snapshot taken before the install, or create a new VM and attach the verified ARM64 ISO. Do not delete the existing virtual disk until you confirm the new VM boots. For hands-on help, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

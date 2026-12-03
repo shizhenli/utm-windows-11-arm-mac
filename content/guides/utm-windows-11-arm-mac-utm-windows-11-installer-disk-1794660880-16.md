@@ -31,8 +31,6 @@ After loading the driver, the disk list should show one unallocated drive matchi
 
 If changes make things worse, revert the VM to its previous settings snapshot or remove the newly added drive. Keep your existing disk image untouched until Setup sees it, so no data is lost.
 
-For a guided review of your VM configuration,
+For a guided review of your VM configuration, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

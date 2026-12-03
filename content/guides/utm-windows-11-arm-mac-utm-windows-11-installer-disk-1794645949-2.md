@@ -33,8 +33,6 @@ After setup copies files, it should reboot into the "Getting devices ready" phas
 
 ## Rollback note
 
-Before deleting partitions, snapshot the VM so you can revert if the target disk contained data you need. If the loop persists after these checks,
+Before deleting partitions, snapshot the VM so you can revert if the target disk contained data you need. If the loop persists after these checks, [ask for help](/#consult) with your UTM version and the step where setup restarts.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and the step where setup restarts.

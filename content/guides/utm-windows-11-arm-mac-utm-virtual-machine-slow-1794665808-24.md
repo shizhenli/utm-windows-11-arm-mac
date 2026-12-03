@@ -29,8 +29,6 @@ After adjusting resources or reverting a snapshot, start the VM and open Task Ma
 
 ## Rollback Note
 
-Before deleting snapshots, duplicate the VM bundle in Finder as a backup. If the VM still fails to boot after reverting, restore that duplicate. For guided diagnosis,
+Before deleting snapshots, duplicate the VM bundle in Finder as a backup. If the VM still fails to boot after reverting, restore that duplicate. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

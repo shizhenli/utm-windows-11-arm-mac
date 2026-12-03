@@ -25,8 +25,6 @@ If the VM is slow or will not shut down, don't keep clicking Shut Down. Instead,
 
 ## Verification Test
 
-After these steps, shut down Windows normally from the Start menu. The VM should power off within 30 seconds. If it still hangs, the issue is likely host-level resource starvation or a corrupted disk image. For a controlled diagnosis of your specific **utm virtual machine slow** behavior,
+After these steps, shut down Windows normally from the Start menu. The VM should power off within 30 seconds. If it still hangs, the issue is likely host-level resource starvation or a corrupted disk image. For a controlled diagnosis of your specific **utm virtual machine slow** behavior, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ After changes, boot the VM and run a 2-minute disk test: open Command Prompt and
 
 ## Rollback Note
 
-If the VM becomes unbootable after these steps, restore the previous snapshot from UTM's snapshot list. Keep a known-good snapshot before further changes. For guided diagnosis,
+If the VM becomes unbootable after these steps, restore the previous snapshot from UTM's snapshot list. Keep a known-good snapshot before further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

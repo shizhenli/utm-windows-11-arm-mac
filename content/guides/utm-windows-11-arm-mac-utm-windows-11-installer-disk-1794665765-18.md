@@ -31,8 +31,6 @@ Create a new minimal VM with a single VirtIO disk and boot the same installer. I
 
 Before changing disk settings, note the original configuration. If a new disk or driver causes boot failures, revert to the previous settings and reattach the original disk.
 
-If these checks don't restore the expected result,
+If these checks don't restore the expected result, [ask for help](/#consult) with your VM settings and driver source details. For the broader **utm windows 11 installer disk** workflow, keep the diagnosis controlled before reinstalling.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your VM settings and driver source details. For the broader **utm windows 11 installer disk** workflow, keep the diagnosis controlled before reinstalling.

@@ -31,8 +31,6 @@ Install a known x86 app such as 7-Zip (x86 edition) from its official site. If i
 
 Before changing emulation settings, create a UTM snapshot. If a registry or emulation tweak causes boot problems, restore the snapshot to return to a known working state.
 
-For a guided review of your **utm windows arm app compatibility** error,
+For a guided review of your **utm windows arm app compatibility** error, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

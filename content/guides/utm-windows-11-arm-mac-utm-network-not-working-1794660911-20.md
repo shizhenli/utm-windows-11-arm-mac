@@ -31,8 +31,6 @@ Open Command Prompt in the VM and run ipconfig. You should see an IPv4 address l
 
 If changes break networking further, revert to a UTM snapshot taken before editing settings. If no snapshot exists, remove the network adapter in UTM, save, then re-add a Shared Network adapter and restart. This resets the virtual NIC without reinstalling Windows.
 
-If the **utm network not working** issue persists after these checks,
+If the **utm network not working** issue persists after these checks, [ask for help](/#consult) with your UTM version and ipconfig output.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your UTM version and ipconfig output.

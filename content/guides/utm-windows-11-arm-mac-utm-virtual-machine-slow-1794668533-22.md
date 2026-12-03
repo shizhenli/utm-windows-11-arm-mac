@@ -27,8 +27,6 @@ Once Windows boots, open Task Manager and watch CPU and disk usage for two minut
 ## Rollback and recovery
 If shutdown still fails, delete the problematic snapshot in UTM's snapshot manager and revert to the previous one. If no snapshot works, create a new VM and attach the existing disk image as a second drive to recover files. This **utm virtual machine slow** condition often clears after reverting to a clean snapshot.
 
-For guided recovery,
+For guided recovery, [ask for help](/#consult).
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult).

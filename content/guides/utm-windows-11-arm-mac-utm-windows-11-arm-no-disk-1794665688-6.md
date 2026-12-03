@@ -29,8 +29,6 @@ Create a fresh test VM with one small VirtIO disk and boot the same installer. I
 
 ## Rollback and recovery
 
-Before changing attachments, duplicate the VM so you can revert. If a new drive does not help, remove it and restore the previous settings. For persistent **utm windows 11 arm no disk** failures after these checks,
+Before changing attachments, duplicate the VM so you can revert. If a new drive does not help, remove it and restore the previous settings. For persistent **utm windows 11 arm no disk** failures after these checks, [ask for help](/#consult) with your VM settings and driver ISO version.
 
 ![UTM virtual machine settings showing a Windows ISO and virtio disk](/images/service-detail-960.webp "UTM Windows 11 ARM disk and driver check")
-
-[Ask for help](/#consult) with your VM settings and driver ISO version.
