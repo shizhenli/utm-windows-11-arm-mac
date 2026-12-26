@@ -1,13 +1,13 @@
 ---
 title: "UTM Shared Folder Not Working: Restore the Missing Windows 11 ARM Drive"
 description: "Diagnose why UTM's shared folder never appears in Windows 11 ARM, check the SPICE guest tools and virtiofs state, and restore the drive safely."
-seo_title: "UTM Shared Folder Not Working: Fix the Missing Windows 11 ARM Drive"
+seo_title: "UTM Shared Folder Not Working: Fix Missing Windows Drive"
 seo_description: "Diagnose why UTM's shared folder never appears in Windows 11 ARM, check the SPICE guest tools and virtiofs state, and restore the drive safely."
 keywords:
   - "utm shared folder not working"
 date: "2026-11-14T19:53:00+08:00"
 publishDate: "2026-11-14T19:53:00+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Virtualization"
